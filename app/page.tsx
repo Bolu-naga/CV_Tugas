@@ -142,8 +142,7 @@ function GlowCard({
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#191812] text-[#f6efe1]">
-      {/* BACKGROUND */}
+<main className="min-h-screen bg-[#191812] text-[#f6efe1]">      {/* BACKGROUND */}
       <div className="pointer-events-none fixed inset-0 z-0">
         <div className="absolute left-[-12%] top-[-10%] h-[520px] w-[520px] rounded-full bg-[#7d8f69]/25 blur-3xl" />
         <div className="absolute right-[-10%] top-[20%] h-[460px] w-[460px] rounded-full bg-[#d7b46a]/20 blur-3xl" />
@@ -153,7 +152,7 @@ export default function Home() {
       </div>
 
       {/* NAVBAR */}
-      <header className="relative z-50 border-b border-white/10 bg-[#191812]/85 backdrop-blur-2xl">
+<header className="sticky top-0 z-[9999] w-full border-b border-white/10 bg-[#191812]/90 backdrop-blur-2xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
           <a
             href="#home"
